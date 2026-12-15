@@ -2,6 +2,7 @@
 title: "Swimming before sunrise"
 description: "An early start on the coast, and the walk back along the cliff."
 author: Nadia Park
+date: 2026-11-28
 cover: ../../assets/blog/coast.jpg
 ---
 

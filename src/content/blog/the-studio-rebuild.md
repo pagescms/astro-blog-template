@@ -2,6 +2,7 @@
 title: "The studio rebuild"
 description: "What we kept, what we moved and what we let go."
 author: Elliot Reed
+date: 2026-11-14
 cover: ../../assets/blog/studio.jpg
 ---
 

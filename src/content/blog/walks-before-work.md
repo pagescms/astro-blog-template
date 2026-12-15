@@ -2,6 +2,7 @@
 title: "Walks before work"
 description: "Why the best ideas show up before nine."
 author: Avery Chen
+date: 2026-11-07
 cover: ../../assets/blog/forest.jpg
 ---
 

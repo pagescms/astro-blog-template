@@ -2,6 +2,7 @@
 title: "A week by the lake"
 description: "Slow mornings and long walks, away from the screen."
 author: Avery Chen
+date: 2026-11-21
 cover: ../../assets/blog/lake.jpg
 ---
 

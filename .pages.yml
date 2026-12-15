@@ -12,4 +12,5 @@ content:
       - { name: description, type: text }
       - { name: author, type: string }
       - { name: cover, type: image }
+      - { name: date, type: date, required: true }
       - { name: body, type: rich-text }

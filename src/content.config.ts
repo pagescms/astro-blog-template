@@ -13,6 +13,7 @@ const blog = defineCollection({
       description: z.string().optional(),
       author: z.string().optional(),
       cover: image().optional(),
+      date: z.coerce.date(),
     }),
 })
 

@@ -25,7 +25,7 @@ Open [localhost:4321](http://localhost:4321/). Pull the latest commit after savi
 - [`src/content/blog/`](src/content/blog/) contains the posts and their YAML front matter.
 - [`src/assets/blog/`](src/assets/blog/) stores images. Select a cover in the editor.
 
-The collection in `src/content.config.ts` checks front matter at build time. Keep posts directly inside `src/content/blog` so the relative cover paths resolve. Astro optimizes each cover and the homepage displays the full stories.
+The collection in `src/content.config.ts` checks front matter at build time. Keep posts directly inside `src/content/blog` so the relative cover paths resolve. Astro optimizes each cover and the homepage displays the full stories, newest first. Set **Date** to change the order. Each title links to that story on the homepage.
 
 ## Build and deploy
 

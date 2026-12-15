@@ -1,7 +1,9 @@
 ---
 import { getCollection, render } from 'astro:content';
 import { Image } from 'astro:assets';
-const posts = await Promise.all((await getCollection('blog')).map(async post => ({
+const entries = await getCollection('blog');
+entries.sort((a, b) => b.data.date.getTime() - a.data.date.getTime() || a.id.localeCompare(b.id));
+const posts = await Promise.all(entries.map(async post => ({
   ...post, ...await render(post)
 })));
 ---
@@ -18,7 +20,12 @@ const posts = await Promise.all((await getCollection('blog')).map(async post => 
       {posts.map(({ id, data, Content }) => (
         <article id={id}>
           <h2><a href={'#' + id}>{data.title}</a></h2>
-          {data.author && <small>By {data.author}</small>}
+          <small>
+            <time datetime={data.date.toISOString().slice(0, 10)}>
+              {data.date.toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 'UTC' })}
+            </time>
+            {data.author && ' · ' + data.author}
+          </small>
           {data.description && <p><em>{data.description}</em></p>}
           {data.cover && <Image src={data.cover} alt="" width={960} />}
           <Content />
