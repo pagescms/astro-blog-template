@@ -31,4 +31,4 @@ The collection in `src/content.config.ts` checks front matter at build time. Kee
 
 Run `npm run build` and publish the contents of `dist/` at your domain root. Configure your host to build from your publishing branch after each push. Pages CMS commits the files to GitHub. Your host runs the build and deploys the result.
 
-[Astro setup guide](https://pagescms.org/docs/integrations/astro/) · [Pages CMS configuration](https://pagescms.org/docs/configuration/)
+[Astro setup guide](https://pagescms.org/docs/integrations/astro/) · [Pages CMS configuration](https://pagescms.org/docs/configuration/) · [MIT license](LICENSE)
